@@ -1,0 +1,32 @@
+.footer {
+  background: #021d38;
+  text-align: center;
+  padding: 20px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.footer-text {
+  font-size: 12px;
+  color: #5b87b8;
+}
+
+.footer-text strong {
+  color: #B5D4F4;
+}
+
+.footer-dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #185FA5;
+}
+
+.footer-heart {
+  color: #378ADD;
+  font-size: 13px;
+  animation: blink 1.8s infinite;
+}

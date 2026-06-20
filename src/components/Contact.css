@@ -1,0 +1,136 @@
+.contact-wrap {
+  background: #042C53;
+  padding: 80px 5%;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* background decorative circles */
+.contact-circle-1 {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+  background: #0C447C;
+  opacity: 0.2;
+  top: -150px;
+  left: -100px;
+  pointer-events: none;
+}
+
+.contact-circle-2 {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: #0C447C;
+  opacity: 0.15;
+  bottom: -100px;
+  right: -80px;
+  pointer-events: none;
+}
+
+.contact-inner {
+  max-width: 600px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.contact-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: rgba(55, 138, 221, 0.2);
+  border: 1px solid rgba(181, 212, 244, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+}
+
+.contact-title {
+  font-size: clamp(26px, 3vw, 38px);
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 10px;
+  letter-spacing: -0.5px;
+}
+
+.contact-sub {
+  font-size: 15px;
+  color: #B5D4F4;
+  margin-bottom: 36px;
+  line-height: 1.7;
+}
+
+.contact-links {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.clink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 13px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  font-family: inherit;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.clink:hover {
+  transform: translateY(-2px);
+}
+
+.clink-main {
+  background: #378ADD;
+  color: #ffffff;
+}
+
+.clink-main:hover {
+  background: #185FA5;
+}
+
+.clink-ghost {
+  background: rgba(255, 255, 255, 0.08);
+  color: #B5D4F4;
+  border: 1.5px solid rgba(181, 212, 244, 0.25);
+}
+
+.clink-ghost:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  border-color: #B5D4F4;
+}
+
+/* DIVIDER */
+.contact-divider {
+  width: 60px;
+  height: 2px;
+  background: #378ADD;
+  margin: 0 auto 28px;
+  border-radius: 2px;
+}
+
+@media (max-width: 640px) {
+  .contact-wrap {
+    padding: 60px 5%;
+  }
+  .contact-links {
+    flex-direction: column;
+    align-items: center;
+  }
+  .clink {
+    width: 100%;
+    justify-content: center;
+  }
+}
