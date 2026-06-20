@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { FiMapPin, FiZap, FiCode, FiAward, FiMail, FiLinkedin, FiArrowRight, FiArrowDown } from 'react-icons/fi'
+import { FiMapPin, FiZap, FiCode, FiAward, FiMail, FiLinkedin, FiGithub, FiArrowRight, FiArrowDown } from 'react-icons/fi'
 import './Hero.css'
 
 const avatarColors = ['#0C447C', '#185FA5', '#378ADD', '#042C53']
@@ -65,6 +65,13 @@ export default function Hero() {
             >
               <FiLinkedin size={15} /> LinkedIn
             </a>
+           <a href="https://github.com/Tanushree-CP"
+  target="_blank"
+  rel="noreferrer"
+  className="btn-outline"
+>
+  <FiGithub size={15} /> GitHub
+</a>
             <a href="#projects" className="btn-outline">
               <FiArrowRight size={15} /> view projects
             </a>

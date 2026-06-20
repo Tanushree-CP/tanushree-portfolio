@@ -56,7 +56,7 @@ export default function Contact() {
           </a>
 
           
-           <a href="#"
+           <a href="https://github.com/Tanushree-CP"
             target="_blank"
             rel="noreferrer"
             className="clink clink-ghost"
